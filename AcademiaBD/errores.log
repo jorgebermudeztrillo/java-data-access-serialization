@@ -1,0 +1,26 @@
+feb 02, 2026 1:54:32 P. M. dao.AlumnoDao anadirAlumno
+SEVERE: Error al insertar en la base de datos: 
+java.sql.SQLException: No suitable driver found for jdbc:mysql://localhost:3306/academia
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:707)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+	at conexion.Conexion.conectar(Conexion.java:28)
+	at dao.AlumnoDao.anadirAlumno(AlumnoDao.java:40)
+	at Main.Main.main(Main.java:71)
+
+feb 02, 2026 1:57:22 P. M. dao.AlumnoDao anadirAlumno
+SEVERE: Error al insertar en la base de datos: 
+java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: NO)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:840)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:416)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:237)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:180)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:682)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+	at conexion.Conexion.conectar(Conexion.java:28)
+	at dao.AlumnoDao.anadirAlumno(AlumnoDao.java:40)
+	at Main.Main.main(Main.java:71)
+
+feb 02, 2026 1:58:35 P. M. dao.AlumnoDao anadirAlumno
+INFO: Alumno añadido correctamente: Enzo
